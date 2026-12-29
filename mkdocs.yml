@@ -64,6 +64,13 @@ nav:
       - Events: api/events.md
       - Models: api/models.md
       - Store: api/store.md
+      - Media types: api/enums.md
+      - Pairing types: api/pairing.md
+      - Command filters: api/filters.md
+      - Errors: api/errors.md
+      - QR rendering: api/qr.md
+      - Session: api/session.md
+      - Finite state machine: api/fsm.md
 
 markdown_extensions:
   - admonition

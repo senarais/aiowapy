@@ -250,7 +250,8 @@ Do not send automated replies for imported history messages. See
 ## Parsing commands
 
 `parse_command(text, prefixes=("/",))` splits a message such as `/echo hello` into its
-parts. It returns a `CommandObject`, or `None` when the text is not a command.
+parts. It returns a `CommandObject`, or `None` when the text is not a command. See the
+[command filters API reference](api/filters.md) for the public types and signatures.
 
 ```python
 from aiowapy.filters import parse_command

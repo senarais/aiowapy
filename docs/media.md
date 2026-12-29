@@ -61,7 +61,7 @@ default MIME string (`"audio/ogg"` when `voice_note=False`, `"audio/ogg; codecs=
 ### MIME types
 
 `mime_type` accepts a `MimeType` member or any string. Common values are listed in
-`MimeType` and hinted as literals, so editors can suggest them:
+[`MimeType`](api/enums.md#aiowapy.enums.MimeType) and hinted as literals, so editors can suggest them:
 
 ```python
 from aiowapy import MimeType
